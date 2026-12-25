@@ -25,3 +25,4 @@ figure{margin:0}figure img{background:#fff;padding:12px;border:1px solid var(--l
 footer{background:var(--field);padding-block:34px;margin-top:0}footer p{margin-bottom:6px}
 @media print{nav,.hero{display:none}}
 .ic{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;max-width:none}.ic a{display:inline-flex;align-items:center;gap:8px;text-decoration:none}.ic a:hover{text-decoration:underline}.ic svg{width:20px;height:20px;fill:currentColor;flex:none}
+.one>div+div{margin-top:44px}.one dd,.one li{max-width:88ch}@media(min-width:561px){.hero~section dl{grid-template-columns:110px minmax(0,1fr)}}
