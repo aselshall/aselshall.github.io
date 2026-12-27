@@ -28,3 +28,5 @@ footer{background:var(--field);padding-block:34px;margin-top:0}footer p{margin-b
 .one>div+div{margin-top:44px}.one dd,.one li{max-width:88ch}@media(min-width:561px){.hero~section dl{grid-template-columns:110px minmax(0,1fr)}}
 .btn{display:inline-block;padding:9px 18px;border:1px solid var(--blue);border-radius:4px;text-decoration:none;font-weight:600}.btn:hover{background:var(--field)}@media(min-width:561px){.sv dl{grid-template-columns:110px minmax(0,1fr)}}.sv dd,.sv li{max-width:88ch}
 @media(min-width:561px){.hero+main dl{grid-template-columns:110px minmax(0,1fr)}}
+
+.pdf{display:inline-block;margin-left:4px;padding:1px 8px;border:1px solid var(--blue);border-radius:4px;font-size:13px;font-weight:600;line-height:1.4;text-decoration:none;white-space:nowrap}.pdf::after{content:" \2193"/""}.pdf:hover{background:var(--field)}
