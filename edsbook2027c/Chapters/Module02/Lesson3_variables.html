@@ -371,6 +371,7 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#video">Video</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#learning-objectives">Learning objectives</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-variable-has-a-name-and-a-value">1. A variable has a name and a value</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#an-updated-variable-does-not-update-the-others">2. An updated variable does not update the others</a></li>
@@ -379,6 +380,7 @@
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#find-the-error">5. Find the error</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#practice-after-the-video">Practice after the video</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-yourself-questions-in-quiz-and-exam-format">Check yourself: questions in quiz and exam format</a></li>
 </ul>
             </nav>
         </div>
@@ -394,7 +396,11 @@
 <h1>Lesson 3: Python Basics 1 - Variables<a class="headerlink" href="#lesson-3-python-basics-1-variables" title="Link to this heading">#</a></h1>
 <p><a class="reference external" href="https://colab.research.google.com/github/aselshall/aselshall.github.io/blob/main/edsbook2027c/notebooks/Lesson3_variables.ipynb"><img alt="Open In Colab" src="https://colab.research.google.com/assets/colab-badge.svg" /></a>   <a class="reference external" href="https://aselshall.github.io/edsbook2027/Chapters/Module02/Lesson3_variables_solution.html">Version with answers</a></p>
 <p>This lesson is modified from <a class="reference external" href="https://geo-python-site.readthedocs.io/en/latest/index.html">geo-python</a>.</p>
+<section id="video">
+<h2>Video<a class="headerlink" href="#video" title="Link to this heading">#</a></h2>
+<p>The video of this lesson will be embedded here after the recording.</p>
 <p>AI can write a program that runs, looks right, and gives a wrong number. One temperature measurement is enough to show how a wrong number appears, and how to find the error. The question of this lesson is: <strong>how do I know that this number is correct?</strong></p>
+</section>
 <section id="learning-objectives">
 <h2>Learning objectives<a class="headerlink" href="#learning-objectives" title="Link to this heading">#</a></h2>
 <p>By the end of this lesson, you will be able to</p>
@@ -643,6 +649,66 @@
 </div>
 </div>
 </section>
+<section id="check-yourself-questions-in-quiz-and-exam-format">
+<h2>Check yourself: questions in quiz and exam format<a class="headerlink" href="#check-yourself-questions-in-quiz-and-exam-format" title="Link to this heading">#</a></h2>
+<p>Answer these five questions without running the code and without AI. The quiz at the beginning of class and the final exam have questions in this format. A question asks for one of four actions: predict the output, find the line with the error, select the check that detects the error, or accept or reject a result.</p>
+<p><strong>Question 1.</strong> What is the output of this code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">level_m</span> <span class="o">=</span> <span class="mf">2.0</span>
+<span class="n">level_cm</span> <span class="o">=</span> <span class="n">level_m</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="n">level_m</span> <span class="o">=</span> <span class="mf">3.0</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">level_cm</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>a) 200.0<br />
+b) 300.0<br />
+c) 3.0<br />
+d) Python raises an error</p>
+<p><strong>Your answer:</strong></p>
+<p><strong>Question 2.</strong> The rainfall was read from a file. What is the output of this code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">rain_mm</span> <span class="o">=</span> <span class="s1">'12.5'</span>
+<span class="n">total_mm</span> <span class="o">=</span> <span class="n">rain_mm</span> <span class="o">+</span> <span class="n">rain_mm</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">total_mm</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>a) 25.0<br />
+b) 12.512.5<br />
+c) 25<br />
+d) Python raises an error</p>
+<p><strong>Your answer:</strong></p>
+<p><strong>Question 3.</strong> Select all names that Python accepts as a variable name.</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">temp_c</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">2m_temp</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">temp-c</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">t</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">flow_cms</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">max</span></code></p></li>
+</ol>
+<p><strong>Your answer:</strong></p>
+<p><strong>Question 4.</strong> This line should convert a temperature from Celsius to Fahrenheit, and the line has an error.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">temp_f</span> <span class="o">=</span> <span class="n">temp_c</span> <span class="o">*</span> <span class="mi">5</span><span class="o">/</span><span class="mi">9</span> <span class="o">+</span> <span class="mi">32</span>
+</pre></div>
+</div>
+<p>Which known value detects the error?<br />
+a) Water freezes at 0 °C, which is 32 °F<br />
+b) Water boils at 100 °C, which is 212 °F<br />
+c) Both known values detect the error<br />
+d) A known value cannot detect the error</p>
+<p><strong>Your answer:</strong></p>
+<p><strong>Question 5.</strong> This code runs and prints 41.0. Which line has the error?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">temp_mon_c</span> <span class="o">=</span> <span class="mf">20.0</span>                      <span class="c1"># line 1</span>
+<span class="n">temp_tue_c</span> <span class="o">=</span> <span class="mf">25.0</span>                      <span class="c1"># line 2</span>
+<span class="n">change_c</span> <span class="o">=</span> <span class="n">temp_tue_c</span> <span class="o">-</span> <span class="n">temp_mon_c</span>     <span class="c1"># line 3</span>
+<span class="n">change_f</span> <span class="o">=</span> <span class="n">change_c</span> <span class="o">*</span> <span class="mi">9</span><span class="o">/</span><span class="mi">5</span> <span class="o">+</span> <span class="mi">32</span>         <span class="c1"># line 4</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">change_f</span><span class="p">)</span>                        <span class="c1"># line 5</span>
+</pre></div>
+</div>
+<p>a) Line 2<br />
+b) Line 3<br />
+c) Line 4<br />
+d) The code has no error</p>
+<p><strong>Your answer:</strong></p>
+</section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -711,6 +777,7 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#video">Video</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#learning-objectives">Learning objectives</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-variable-has-a-name-and-a-value">1. A variable has a name and a value</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#an-updated-variable-does-not-update-the-others">2. An updated variable does not update the others</a></li>
@@ -719,6 +786,7 @@
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#find-the-error">5. Find the error</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#practice-after-the-video">Practice after the video</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-yourself-questions-in-quiz-and-exam-format">Check yourself: questions in quiz and exam format</a></li>
 </ul>
   </nav></div>
 

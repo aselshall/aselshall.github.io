@@ -371,6 +371,7 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#video">Video</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#learning-objectives">Learning objectives</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#index-and-slice">1. Index and slice</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-a-record">2. Check a record</a></li>
@@ -379,6 +380,7 @@
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#find-the-error">5. Find the error</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#practice-after-the-video">Practice after the video</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-yourself-questions-in-quiz-and-exam-format">Check yourself: questions in quiz and exam format</a></li>
 </ul>
             </nav>
         </div>
@@ -394,7 +396,11 @@
 <h1>Lesson 4: Python Basics 2 - Lists<a class="headerlink" href="#lesson-4-python-basics-2-lists" title="Link to this heading">#</a></h1>
 <p><a class="reference external" href="https://colab.research.google.com/github/aselshall/aselshall.github.io/blob/main/edsbook2027/notebooks/Lesson4_lists_solution.ipynb"><img alt="Open In Colab" src="https://colab.research.google.com/assets/colab-badge.svg" /></a>   <a class="reference external" href="https://aselshall.github.io/edsbook2027c/Chapters/Module02/Lesson4_lists.html">Clean version</a></p>
 <p>This lesson is modified from <a class="reference external" href="https://geo-python-site.readthedocs.io/en/latest/index.html">geo-python</a>.</p>
+<section id="video">
+<h2>Video<a class="headerlink" href="#video" title="Link to this heading">#</a></h2>
+<p>The video of this lesson will be embedded here after the recording.</p>
 <p>One measurement is a variable. A week of measurements is a list. A list is simple, and two errors are common: the program takes the wrong item, or the program includes a value that is not a measurement. Both errors can give a number that looks right.</p>
+</section>
 <section id="learning-objectives">
 <h2>Learning objectives<a class="headerlink" href="#learning-objectives" title="Link to this heading">#</a></h2>
 <p>By the end of this lesson, you will be able to</p>
@@ -853,6 +859,76 @@ Mean water level: 2.25 m from 4 values
 <summary><b>Answer</b></summary>
 <p>The method <code class="docutils literal notranslate"><span class="pre">sort()</span></code> changes the list itself, and returns <code class="docutils literal notranslate"><span class="pre">None</span></code>. The variable <code class="docutils literal notranslate"><span class="pre">sorted_values</span></code> stores <code class="docutils literal notranslate"><span class="pre">None</span></code>. The methods <code class="docutils literal notranslate"><span class="pre">append()</span></code>, <code class="docutils literal notranslate"><span class="pre">remove()</span></code>, and <code class="docutils literal notranslate"><span class="pre">reverse()</span></code> work in the same way.</p>
 </details></section>
+<section id="check-yourself-questions-in-quiz-and-exam-format">
+<h2>Check yourself: questions in quiz and exam format<a class="headerlink" href="#check-yourself-questions-in-quiz-and-exam-format" title="Link to this heading">#</a></h2>
+<p>Answer these five questions without running the code and without AI. The quiz at the beginning of class and the final exam have questions in this format. A question asks for one of four actions: predict the output, find the line with the error, select the check that detects the error, or accept or reject a result.</p>
+<p><strong>Question 1.</strong> What is the output of this code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">rain_mm</span> <span class="o">=</span> <span class="p">[</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">5.1</span><span class="p">,</span> <span class="mf">12.7</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">2.5</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">rain_mm</span><span class="p">[</span><span class="mi">1</span><span class="p">:</span><span class="mi">3</span><span class="p">])</span>
+</pre></div>
+</div>
+<p>a) [0.0, 5.1, 12.7]<br />
+b) [5.1, 12.7]<br />
+c) [5.1, 12.7, 0.0]<br />
+d) [0.0, 5.1]</p>
+<details>
+<summary><b>Answer</b></summary>
+<p><strong>b)</strong> The index starts at 0, and the slice stops before index 3. The slice has 3 - 1 = 2 items.</p>
+</details><p><strong>Question 2.</strong> Select all lines that give the text <code class="docutils literal notranslate"><span class="pre">'Fri'</span></code>.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">days</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Mon'</span><span class="p">,</span> <span class="s1">'Tue'</span><span class="p">,</span> <span class="s1">'Wed'</span><span class="p">,</span> <span class="s1">'Thu'</span><span class="p">,</span> <span class="s1">'Fri'</span><span class="p">]</span>
+</pre></div>
+</div>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">days[-1]</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">days[5]</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">days[len(days)</span> <span class="pre">-</span> <span class="pre">1]</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">days[4]</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">days[len(days)]</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">days[4:5]</span></code></p></li>
+</ol>
+<details>
+<summary><b>Answer</b></summary>
+<p><strong>1, 3, and 4.</strong> Lines 2 and 5 stop with an <code class="docutils literal notranslate"><span class="pre">IndexError</span></code>, because the last index is 4. Line 6 gives the list <code class="docutils literal notranslate"><span class="pre">['Fri']</span></code>, which is not the text <code class="docutils literal notranslate"><span class="pre">'Fri'</span></code>.</p>
+</details><p><strong>Question 3.</strong> What is the output of this code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Homestead'</span><span class="p">,</span> <span class="s1">'Immokalee'</span><span class="p">,</span> <span class="s1">'Clewiston'</span><span class="p">]</span>
+<span class="n">temps_c</span> <span class="o">=</span> <span class="p">[</span><span class="mf">24.5</span><span class="p">,</span> <span class="mf">23.9</span><span class="p">,</span> <span class="mf">23.1</span><span class="p">]</span>
+<span class="n">temps_c</span><span class="o">.</span><span class="n">sort</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">names</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">temps_c</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+</pre></div>
+</div>
+<p>a) Homestead 24.5<br />
+b) Clewiston 23.1<br />
+c) Homestead 23.1<br />
+d) Python raises an error</p>
+<details>
+<summary><b>Answer</b></summary>
+<p><strong>c)</strong> The method <code class="docutils literal notranslate"><span class="pre">sort()</span></code> changed the order of <code class="docutils literal notranslate"><span class="pre">temps_c</span></code> only. The value 23.1 belongs to Clewiston, so the printed line gives Homestead a temperature of another station. The code runs without an error message.</p>
+</details><p><strong>Question 4.</strong> The mean water level from this code is -23.1 m. Which line detects the reason with one result?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">levels_m</span> <span class="o">=</span> <span class="p">[</span><span class="mf">2.0</span><span class="p">,</span> <span class="mf">2.2</span><span class="p">,</span> <span class="o">-</span><span class="mf">99.0</span><span class="p">,</span> <span class="mf">2.4</span><span class="p">]</span>
+<span class="n">mean_m</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">levels_m</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">levels_m</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>a) <code class="docutils literal notranslate"><span class="pre">print(len(levels_m))</span></code><br />
+b) <code class="docutils literal notranslate"><span class="pre">print(min(levels_m))</span></code><br />
+c) <code class="docutils literal notranslate"><span class="pre">print(type(levels_m))</span></code><br />
+d) <code class="docutils literal notranslate"><span class="pre">print(levels_m[0])</span></code></p>
+<details>
+<summary><b>Answer</b></summary>
+<p><strong>b)</strong> The minimum is -99.0, which is a code for a missing value and not a measurement. The correct mean of the three measurements is 2.2 m. Here the wrong mean is impossible. A missing value of 0 gives a mean that looks right, so check <code class="docutils literal notranslate"><span class="pre">min()</span></code> and <code class="docutils literal notranslate"><span class="pre">max()</span></code> before each mean.</p>
+</details><p><strong>Question 5.</strong> What is the output of this code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">week_mm</span> <span class="o">=</span> <span class="p">[</span><span class="mf">3.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">6.0</span><span class="p">]</span>
+<span class="n">week_mm</span><span class="o">.</span><span class="n">append</span><span class="p">([</span><span class="mf">4.0</span><span class="p">,</span> <span class="mf">5.0</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">week_mm</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>a) 3<br />
+b) 4<br />
+c) 5<br />
+d) Python raises an error</p>
+<details>
+<summary><b>Answer</b></summary>
+<p><strong>b)</strong> The method <code class="docutils literal notranslate"><span class="pre">append()</span></code> adds one item, and the item here is a list. The list has four items and not five daily values, and <code class="docutils literal notranslate"><span class="pre">sum(week_mm)</span></code> stops with an error. To add two values, use <code class="docutils literal notranslate"><span class="pre">week_mm</span> <span class="pre">=</span> <span class="pre">week_mm</span> <span class="pre">+</span> <span class="pre">[4.0,</span> <span class="pre">5.0]</span></code>.</p>
+</details></section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -921,6 +997,7 @@ Mean water level: 2.25 m from 4 values
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#video">Video</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#learning-objectives">Learning objectives</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#index-and-slice">1. Index and slice</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-a-record">2. Check a record</a></li>
@@ -929,6 +1006,7 @@ Mean water level: 2.25 m from 4 values
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#find-the-error">5. Find the error</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#practice-after-the-video">Practice after the video</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-yourself-questions-in-quiz-and-exam-format">Check yourself: questions in quiz and exam format</a></li>
 </ul>
   </nav></div>
 

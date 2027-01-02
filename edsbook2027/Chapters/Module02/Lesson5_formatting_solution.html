@@ -371,6 +371,7 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#video">Video</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#learning-objectives">Learning objectives</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#text-and-numbers-in-one-sentence">1. Text and numbers in one sentence</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#format-the-number">2. Format the number</a></li>
@@ -378,6 +379,7 @@
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#find-the-error">4. Find the error</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#practice-after-the-video">Practice after the video</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-yourself-questions-in-quiz-and-exam-format">Check yourself: questions in quiz and exam format</a></li>
 </ul>
             </nav>
         </div>
@@ -393,7 +395,11 @@
 <h1>Lesson 5: Python Basics 3 - Formatting<a class="headerlink" href="#lesson-5-python-basics-3-formatting" title="Link to this heading">#</a></h1>
 <p><a class="reference external" href="https://colab.research.google.com/github/aselshall/aselshall.github.io/blob/main/edsbook2027/notebooks/Lesson5_formatting_solution.ipynb"><img alt="Open In Colab" src="https://colab.research.google.com/assets/colab-badge.svg" /></a>   <a class="reference external" href="https://aselshall.github.io/edsbook2027c/Chapters/Module02/Lesson5_formatting.html">Clean version</a></p>
 <p>This lesson is modified from <a class="reference external" href="https://geo-python-site.readthedocs.io/en/latest/index.html">geo-python</a>.</p>
+<section id="video">
+<h2>Video<a class="headerlink" href="#video" title="Link to this heading">#</a></h2>
+<p>The video of this lesson will be embedded here after the recording.</p>
 <p>The reader of a report does not see the code. The reader sees one sentence with a number, a unit, and a claim. An error in the sentence is an error in the result, even if every calculation is correct.</p>
+</section>
 <section id="learning-objectives">
 <h2>Learning objectives<a class="headerlink" href="#learning-objectives" title="Link to this heading">#</a></h2>
 <p>By the end of this lesson, you will be able to</p>
@@ -774,6 +780,65 @@ Check: 0.8 mg/L
 <details>
 <summary><b>Answer</b></summary>
 <p>The number 24.5 was typed by hand, so the sentence did not change with the data. The correct mean is 24.75 °C.</p>
+</details></section>
+<section id="check-yourself-questions-in-quiz-and-exam-format">
+<h2>Check yourself: questions in quiz and exam format<a class="headerlink" href="#check-yourself-questions-in-quiz-and-exam-format" title="Link to this heading">#</a></h2>
+<p>Answer these five questions without running the code and without AI. The quiz at the beginning of class and the final exam have questions in this format. A question asks for one of four actions: predict the output, find the line with the error, select the check that detects the error, or accept or reject a result.</p>
+<p><strong>Question 1.</strong> What is the output of this code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">do_mgl</span> <span class="o">=</span> <span class="mf">6.456</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Dissolved oxygen is </span><span class="si">{</span><span class="n">do_mgl</span><span class="si">:</span><span class="s1">.1f</span><span class="si">}</span><span class="s1"> mg/L'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>a) Dissolved oxygen is 6.4 mg/L<br />
+b) Dissolved oxygen is 6.5 mg/L<br />
+c) Dissolved oxygen is 6.456 mg/L<br />
+d) Dissolved oxygen is {do_mgl:.1f} mg/L</p>
+<details>
+<summary><b>Answer</b></summary>
+<p><strong>b)</strong> The format <code class="docutils literal notranslate"><span class="pre">.1f</span></code> rounds the value to one decimal. The variable <code class="docutils literal notranslate"><span class="pre">do_mgl</span></code> still stores 6.456.</p>
+</details><p><strong>Question 2.</strong> What is the output of this code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">fraction</span> <span class="o">=</span> <span class="mf">0.075</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">fraction</span><span class="si">:</span><span class="s1">.1%</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>a) 0.1%<br />
+b) 7.5%<br />
+c) 0.075%<br />
+d) 75.0%</p>
+<details>
+<summary><b>Answer</b></summary>
+<p><strong>b)</strong> The format <code class="docutils literal notranslate"><span class="pre">%</span></code> multiplies the value by 100 and adds the percent sign.</p>
+</details><p><strong>Question 3.</strong> What is the output of this code?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">removal</span> <span class="o">=</span> <span class="p">(</span><span class="mi">50</span> <span class="o">-</span> <span class="mi">20</span><span class="p">)</span> <span class="o">/</span> <span class="mi">50</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'The treatment removed </span><span class="si">{</span><span class="n">removal</span><span class="si">:</span><span class="s1">.0%</span><span class="si">}</span><span class="s1"> of the nitrate.'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>a) The treatment removed 60% of the nitrate.<br />
+b) The treatment removed 0.6% of the nitrate.<br />
+c) The treatment removed 6000% of the nitrate.<br />
+d) Python raises an error</p>
+<details>
+<summary><b>Answer</b></summary>
+<p><strong>c)</strong> The value was multiplied by 100 two times: once in the first line, and once by the format <code class="docutils literal notranslate"><span class="pre">%</span></code>. A removal above 100% is impossible, so the result is rejected. Remove <code class="docutils literal notranslate"><span class="pre">*</span> <span class="pre">100</span></code> from the first line.</p>
+</details><p><strong>Question 4.</strong> Nitrate increased from 2.0 mg/L to 2.5 mg/L. Which line calculates the increase as a fraction of the first value?<br />
+a) <code class="docutils literal notranslate"><span class="pre">(2.5</span> <span class="pre">-</span> <span class="pre">2.0)</span> <span class="pre">/</span> <span class="pre">2.5</span></code><br />
+b) <code class="docutils literal notranslate"><span class="pre">(2.5</span> <span class="pre">-</span> <span class="pre">2.0)</span> <span class="pre">/</span> <span class="pre">2.0</span></code><br />
+c) <code class="docutils literal notranslate"><span class="pre">2.5</span> <span class="pre">/</span> <span class="pre">2.0</span></code><br />
+d) <code class="docutils literal notranslate"><span class="pre">2.0</span> <span class="pre">/</span> <span class="pre">2.5</span></code></p>
+<details>
+<summary><b>Answer</b></summary>
+<p><strong>b)</strong> The increase is 25% of the first value. The check is 2.0 × 1.25 = 2.5. Line a) gives 20%, which is the increase as a fraction of the last value.</p>
+</details><p><strong>Question 5.</strong> A program calculates the mean of three daily values of PM2.5 and prints this sentence: <code class="docutils literal notranslate"><span class="pre">The</span> <span class="pre">mean</span> <span class="pre">PM2.5</span> <span class="pre">is</span> <span class="pre">8.27</span> <span class="pre">µg/m³,</span> <span class="pre">so</span> <span class="pre">the</span> <span class="pre">air</span> <span class="pre">is</span> <span class="pre">safe.</span></code> The annual standard of the EPA is 9.0 µg/m³. Select all correct statements.</p>
+<ol class="arabic simple">
+<li><p>The two decimals show that the measurement is accurate to 0.01 µg/m³</p></li>
+<li><p>The mean of the three days is below 9.0 µg/m³</p></li>
+<li><p>A mean of three days cannot be compared with an annual standard</p></li>
+<li><p>The word “safe” claims more than the number shows</p></li>
+<li><p>The sentence is correct because the program calculated the number</p></li>
+</ol>
+<details>
+<summary><b>Answer</b></summary>
+<p><strong>2, 3, and 4.</strong> The number of decimals is a choice in the format, and does not show the accuracy of the instrument. A calculated number is not a verified claim.</p>
 </details><details>
 <summary><b>Older styles that you may read</b></summary>
 <p>Older code, and sometimes AI, uses two other styles. You need to recognize them, and you do not need to write them.</p>
@@ -850,6 +915,7 @@ Check: 0.8 mg/L
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#video">Video</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#learning-objectives">Learning objectives</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#text-and-numbers-in-one-sentence">1. Text and numbers in one sentence</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#format-the-number">2. Format the number</a></li>
@@ -857,6 +923,7 @@ Check: 0.8 mg/L
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#find-the-error">4. Find the error</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#practice-after-the-video">Practice after the video</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-yourself-questions-in-quiz-and-exam-format">Check yourself: questions in quiz and exam format</a></li>
 </ul>
   </nav></div>
 
